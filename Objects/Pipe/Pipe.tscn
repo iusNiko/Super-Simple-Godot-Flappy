@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c85qtiwiuvyg5"]
+
+[ext_resource type="Script" uid="uid://danyesjkgmvmo" path="res://Objects/Pipe/Pipe.cs" id="1_extug"]
+[ext_resource type="Texture2D" uid="uid://btn84ycn7elkb" path="res://Assets/Textures/Pipe.png" id="1_lkrw3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_extug"]
+size = Vector2(24, 640)
+
+[node name="Pipe" type="StaticBody2D" unique_id=1831938570]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_extug")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1793324738]
+texture = ExtResource("1_lkrw3")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=850019800]
+position = Vector2(12, 320)
+shape = SubResource("RectangleShape2D_extug")

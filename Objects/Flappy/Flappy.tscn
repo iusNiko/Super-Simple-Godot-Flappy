@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://ctpakp66gr0d7"]
+
+[ext_resource type="Texture2D" uid="uid://d0fwf7etlr6x5" path="res://Assets/Textures/flappy.png" id="1_j5ww2"]
+[ext_resource type="Script" uid="uid://bjvk0jkn5v0s2" path="res://Objects/Flappy/Flappy.cs" id="1_qa8hc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qa8hc"]
+atlas = ExtResource("1_j5ww2")
+region = Rect2(0, 0, 15, 9)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dfiyv"]
+atlas = ExtResource("1_j5ww2")
+region = Rect2(15, 0, 15, 9)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5mbxv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qa8hc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dfiyv")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_b5qr7"]
+radius = 3.0
+
+[node name="Flappy" type="CharacterBody2D" unique_id=498958730]
+collision_mask = 2
+motion_mode = 1
+script = ExtResource("1_qa8hc")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=67904770]
+sprite_frames = SubResource("SpriteFrames_5mbxv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=29403862]
+position = Vector2(0, -1)
+shape = SubResource("CircleShape2D_b5qr7")

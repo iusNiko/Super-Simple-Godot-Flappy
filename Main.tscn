@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bwmiq5fxsjnjw"]
+
+[ext_resource type="PackedScene" uid="uid://ctpakp66gr0d7" path="res://Objects/Flappy/Flappy.tscn" id="1_glv2v"]
+
+[node name="Main" type="Node2D" unique_id=331257648]
+
+[node name="Flappy" parent="." unique_id=498958730 instance=ExtResource("1_glv2v")]
+position = Vector2(44, 109)
+RotationOnFlapDegrees = 90.0
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=732768550]
+anchor_mode = 0
